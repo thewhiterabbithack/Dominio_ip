@@ -5,6 +5,8 @@ from termcolor import colored
 import signal
 import sys
 
+# Script que saca la ip de un dominio y viceversa
+
 def saliendo(sig, frame):
     print (colored('Adios y gracias por usar mi programa', 'yellow'))
     time.sleep(2)
