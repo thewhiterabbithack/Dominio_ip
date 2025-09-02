@@ -4,6 +4,14 @@ import time
 from termcolor import colored
 import signal
 import sys
+import pyfiglet
+
+
+banner = pyfiglet.figlet_format("THE WHITERABBIT")
+print(banner)
+
+
+
 
 # Script que saca la ip de un dominio y viceversa
 
